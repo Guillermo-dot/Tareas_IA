@@ -1,4 +1,4 @@
-# Ejercicio 2 — Comparar Greedy y A*
+# Ejercicio 5 — Comparar Greedy y A*
 
 > Los resultados se obtuvieron ejecutando los programas del repositorio. Las evidencias están incluidas como imágenes PNG.
 

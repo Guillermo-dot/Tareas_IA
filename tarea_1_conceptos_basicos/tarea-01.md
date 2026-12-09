@@ -1,4 +1,4 @@
-# Ejercicio 2 — Aplicaciones de IA que uso o he usado
+# Ejercicio 1 — Aplicaciones de IA que uso o he usado
 
 ## 1. Claude
 
