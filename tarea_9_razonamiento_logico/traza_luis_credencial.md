@@ -1,0 +1,31 @@
+## Corrida con hecho adicional — AccesoNoche(Luis)
+### Forward chaining
+Hechos iniciales: Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis)
+Consulta: AccesoNoche(Luis)
+-- Ronda 1; base al inicio: Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis)
+Dispara R_miembro_est con {'x_1': 'Ana'}: Miembro(Ana)
+Dispara R_miembro_est con {'x_1': 'Luis'}: Miembro(Luis)
+Dispara R_miembro_prof con {'x_2': 'Marta'}: Miembro(Marta)
+Dispara R_beca con {'x_4': 'Ana'}: Becario(Ana)
+Dispara R_beca con {'x_4': 'Luis'}: Becario(Luis)
+-- Ronda 2; base al inicio: Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis), Miembro(Ana), Miembro(Luis), Miembro(Marta), Becario(Ana), Becario(Luis)
+Dispara R_acceso con {'x_7': 'Ana'}: AccesoNoche(Ana)
+Dispara R_acceso con {'x_7': 'Luis'}: AccesoNoche(Luis)
+Dispara R_acceso con {'x_7': 'Marta'}: AccesoNoche(Marta)
+-- Ronda 3; base al inicio: Estudiante(Ana), Estudiante(Luis), Profesor(Marta), TieneCredencial(Ana), TieneCredencial(Marta), HorarioNocturno(Hoy), TieneCredencial(Luis), Miembro(Ana), Miembro(Luis), Miembro(Marta), Becario(Ana), Becario(Luis), AccesoNoche(Ana), AccesoNoche(Luis), AccesoNoche(Marta)
+Punto fijo: no hay hechos nuevos.
+Resultado: SÍ
+Átomos nuevos (orden): Miembro(Ana), Miembro(Luis), Miembro(Marta), Becario(Ana), Becario(Luis), AccesoNoche(Ana), AccesoNoche(Luis), AccesoNoche(Marta)
+### Backward chaining
+Consulta: AccesoNoche(Luis)
+Meta: AccesoNoche(Luis)
+Prueba R_acceso: AccesoNoche(x_3)
+  Meta: Miembro(Luis)
+  Prueba R_miembro_est: Miembro(x_4)
+    Meta: Estudiante(Luis)
+    Hecho: Estudiante(Luis)
+    Meta: TieneCredencial(Luis)
+    Hecho: TieneCredencial(Luis)
+  Meta: HorarioNocturno(Hoy)
+  Hecho: HorarioNocturno(Hoy)
+Resultado: SÍ

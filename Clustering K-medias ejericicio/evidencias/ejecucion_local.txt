@@ -1,0 +1,2 @@
+Original inertia k3/k5/k8= 653.217 224.074 127.131 silhouette best= 4 (0.6885) sil k4/k5= 0.6885 0.6268
+Modificado inertia k3/k5/k8= 14262.409 792.437 651.191 silhouette best= 5 (0.8582) sil k4/k5= 0.6891 0.8582
